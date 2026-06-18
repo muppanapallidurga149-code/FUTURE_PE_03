@@ -1,0 +1,41 @@
+# Prompts Used
+
+## Prompt 1
+
+Generate SEO keywords for a beauty salon in Vijayawada.
+
+Include:
+- Primary Keywords
+- Secondary Keywords
+- Long-tail Keywords
+
+---
+
+## Prompt 2
+
+Create an SEO blog outline for:
+
+Best Beauty Salon in Vijayawada
+
+Include:
+- H1
+- H2
+- H3
+- FAQ Section
+
+---
+
+## Prompt 3
+
+Write a 1000-word SEO blog post using the outline.
+
+---
+
+## Prompt 4
+
+Create a content cluster.
+
+Include:
+- Pillar Page
+- Supporting Blogs
+- Internal Linking Ideas
